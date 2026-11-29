@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-11-28T20:56:23Z",
-  "run_date": "2026-11-28",
+  "run_time": "2026-11-29T21:19:10Z",
+  "run_date": "2026-11-29",
   "first_run_date": "2026-11-25",
-  "days_with_success": 4,
-  "open": 11118,
-  "new_today": 30,
-  "removed_today": 146,
+  "days_with_success": 5,
+  "open": 11115,
+  "new_today": 8,
+  "removed_today": 11,
   "sources": [
     {
       "name": "affirm",
@@ -20,7 +20,7 @@
       "employer": "Block",
       "ats": "greenhouse",
       "ok": true,
-      "count": 183,
+      "count": 184,
       "error": ""
     },
     {
@@ -28,7 +28,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 266,
+      "count": 262,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 256,
+      "count": 257,
       "error": ""
     },
     {
@@ -60,7 +60,7 @@
       "employer": "Figure",
       "ats": "greenhouse",
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": ""
     },
     {
@@ -155,9 +155,9 @@
       "name": "capitalone",
       "employer": "Capital One",
       "ats": "workday",
-      "ok": true,
-      "count": 2053,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "keybank",
@@ -172,23 +172,23 @@
       "employer": "M&T Bank",
       "ats": "workday",
       "ok": true,
-      "count": 723,
+      "count": 722,
       "error": ""
     },
     {
       "name": "pnc",
       "employer": "PNC",
       "ats": "workday",
-      "ok": true,
-      "count": 1543,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "TimeoutError: Workday board not finished after 600s (offset 720 of 1543)"
     },
     {
       "name": "spglobal",
       "employer": "S&P Global",
       "ats": "workday",
       "ok": true,
-      "count": 358,
+      "count": 359,
       "error": ""
     },
     {
@@ -203,17 +203,17 @@
       "name": "truist",
       "employer": "Truist",
       "ats": "workday",
-      "ok": true,
-      "count": 1302,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "TimeoutError: Workday board not finished after 535s (offset 1260 of 1301)"
     },
     {
       "name": "wellsfargo",
       "employer": "Wells Fargo",
       "ats": "workday",
-      "ok": true,
-      "count": 1304,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "skipped: Workday time budget used up"
     }
   ]
 }
