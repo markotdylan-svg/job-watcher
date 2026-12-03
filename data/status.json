@@ -1,18 +1,18 @@
 {
-  "run_time": "2026-12-03T01:35:45Z",
+  "run_time": "2026-12-03T15:54:03Z",
   "run_date": "2026-12-03",
   "first_run_date": "2026-11-25",
   "days_with_success": 8,
-  "open": 11242,
-  "new_today": 412,
-  "removed_today": 291,
+  "open": 11207,
+  "new_today": 529,
+  "removed_today": 457,
   "sources": [
     {
       "name": "affirm",
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 218,
+      "count": 217,
       "error": ""
     },
     {
@@ -20,7 +20,7 @@
       "employer": "Block",
       "ats": "greenhouse",
       "ok": true,
-      "count": 179,
+      "count": 177,
       "error": ""
     },
     {
@@ -36,7 +36,7 @@
       "employer": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "count": 77,
+      "count": 76,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 180,
+      "count": 179,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
       "employer": "Sezzle",
       "ats": "greenhouse",
       "ok": true,
-      "count": 206,
+      "count": 209,
       "error": ""
     },
     {
@@ -108,7 +108,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 761,
+      "count": 758,
       "error": ""
     },
     {
@@ -148,7 +148,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 414,
+      "count": 410,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2050,
+      "count": 2044,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 577,
+      "count": 575,
       "error": ""
     },
     {
@@ -172,7 +172,7 @@
       "employer": "M&T Bank",
       "ats": "workday",
       "ok": true,
-      "count": 731,
+      "count": 728,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "employer": "PNC",
       "ats": "workday",
       "ok": true,
-      "count": 1690,
+      "count": 1691,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
       "employer": "S&P Global",
       "ats": "workday",
       "ok": true,
-      "count": 352,
+      "count": 345,
       "error": ""
     },
     {
@@ -196,7 +196,7 @@
       "employer": "Synchrony",
       "ats": "workday",
       "ok": true,
-      "count": 29,
+      "count": 26,
       "error": ""
     },
     {
@@ -212,7 +212,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1377,
+      "count": 1371,
       "error": ""
     }
   ]

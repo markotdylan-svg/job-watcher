@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-03T01:35:45Z",
+  "run_time": "2026-12-03T15:54:03Z",
   "run_date": "2026-12-03",
   "sources": [
     {
       "ok": true,
-      "count": 218,
+      "count": 217,
       "error": "",
       "name": "affirm",
       "employer": "Affirm",
@@ -13,7 +13,7 @@
     },
     {
       "ok": true,
-      "count": 179,
+      "count": 177,
       "error": "",
       "name": "block",
       "employer": "Block",
@@ -31,7 +31,7 @@
     },
     {
       "ok": true,
-      "count": 77,
+      "count": 76,
       "error": "",
       "name": "chime",
       "employer": "Chime",
@@ -54,7 +54,7 @@
       "name": "enova",
       "employer": "Enova",
       "ats": "greenhouse",
-      "seconds": 0.1
+      "seconds": 0.3
     },
     {
       "ok": true,
@@ -85,7 +85,7 @@
     },
     {
       "ok": true,
-      "count": 180,
+      "count": 179,
       "error": "",
       "name": "robinhood",
       "employer": "Robinhood",
@@ -94,7 +94,7 @@
     },
     {
       "ok": true,
-      "count": 206,
+      "count": 209,
       "error": "",
       "name": "sezzle",
       "employer": "Sezzle",
@@ -112,7 +112,7 @@
     },
     {
       "ok": true,
-      "count": 761,
+      "count": 758,
       "error": "",
       "name": "stripe",
       "employer": "Stripe",
@@ -144,7 +144,7 @@
       "name": "plaid",
       "employer": "Plaid",
       "ats": "ashby",
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "ok": true,
@@ -153,70 +153,70 @@
       "name": "wealthfront",
       "employer": "Wealthfront",
       "ats": "lever",
-      "seconds": 0.7
+      "seconds": 6.2
     },
     {
       "ok": true,
-      "count": 414,
+      "count": 410,
       "error": "",
       "name": "experian",
       "employer": "Experian",
       "ats": "smartrecruiters",
-      "seconds": 2.3
+      "seconds": 2.5
     },
     {
       "ok": true,
-      "count": 2050,
+      "count": 2044,
       "error": "",
       "name": "capitalone",
       "employer": "Capital One",
       "ats": "workday",
-      "seconds": 552.0
+      "seconds": 132.2
     },
     {
       "ok": true,
-      "count": 577,
+      "count": 575,
       "error": "",
       "name": "keybank",
       "employer": "KeyBank",
       "ats": "workday",
-      "seconds": 370.4
+      "seconds": 60.5
     },
     {
       "ok": true,
-      "count": 731,
+      "count": 728,
       "error": "",
       "name": "mtb",
       "employer": "M&T Bank",
       "ats": "workday",
-      "seconds": 269.0
+      "seconds": 75.5
     },
     {
       "ok": true,
-      "count": 1690,
+      "count": 1691,
       "error": "",
       "name": "pnc",
       "employer": "PNC",
       "ats": "workday",
-      "seconds": 352.4
+      "seconds": 200.6
     },
     {
       "ok": true,
-      "count": 352,
+      "count": 345,
       "error": "",
       "name": "spglobal",
       "employer": "S&P Global",
       "ats": "workday",
-      "seconds": 45.9
+      "seconds": 29.7
     },
     {
       "ok": true,
-      "count": 29,
+      "count": 26,
       "error": "",
       "name": "synchrony",
       "employer": "Synchrony",
       "ats": "workday",
-      "seconds": 2.6
+      "seconds": 2.7
     },
     {
       "ok": true,
@@ -225,16 +225,16 @@
       "name": "truist",
       "employer": "Truist",
       "ats": "workday",
-      "seconds": 319.7
+      "seconds": 122.1
     },
     {
       "ok": true,
-      "count": 1377,
+      "count": 1371,
       "error": "",
       "name": "wellsfargo",
       "employer": "Wells Fargo",
       "ats": "workday",
-      "seconds": 223.2
+      "seconds": 142.0
     }
   ]
 }
