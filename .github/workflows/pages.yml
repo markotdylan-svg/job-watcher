@@ -7,11 +7,6 @@ on:
     workflows: ["Daily run"]
     types: [completed]
   workflow_dispatch:
-    inputs:
-      include_data:
-        description: "Copy data/history.csv and data/status.json into the site"
-        type: boolean
-        default: true
 
 permissions:
   contents: read
@@ -20,31 +15,49 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main   # after a daily run, deploy the commit it just pushed
-      - name: Assemble site with the data files
+      - name: Assemble the site with the two data files
         run: |
           mkdir -p _site/data
           cp -r site/. _site/
-          if [ "${{ inputs.include_data }}" != "false" ]; then
-            for f in history.csv status.json; do
-              if [ -f "data/$f" ]; then cp "data/$f" _site/data/; fi
-            done
-          fi
+          for f in history.csv status.json; do
+            if [ -f "data/$f" ]; then cp "data/$f" _site/data/; fi
+          done
           ls -la _site _site/data
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
-      - id: deployment
+
+  # Deploying in its own job, after the upload has finished, gives GitHub time to
+  # register the artifact. The deploy is tried up to three times because GitHub
+  # sometimes fails to find a just-uploaded artifact.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d3.outputs.page_url || steps.d2.outputs.page_url || steps.d1.outputs.page_url }}
+    steps:
+      - id: d1
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.d1.outcome == 'failure'
+        run: sleep 30
+      - id: d2
+        if: steps.d1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.d1.outcome == 'failure' && steps.d2.outcome == 'failure'
+        run: sleep 60
+      - id: d3
+        if: steps.d1.outcome == 'failure' && steps.d2.outcome == 'failure'
         uses: actions/deploy-pages@v4
