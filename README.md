@@ -162,6 +162,8 @@ keeps a copy of every page and data file it loads, and serves that copy when off
 
 | Path | What it does |
 |---|---|
+| `README.md` | This file. |
+| `jobwatcher/__init__.py` | Marks `jobwatcher` as a package. |
 | `jobwatcher/sources.py` | The watch list: each employer, its ATS and board id, and its search term if any. |
 | `jobwatcher/fetch.py` | Calls each ATS API (with paging, retries and backoff) and reads/writes the gzip raw files. |
 | `jobwatcher/normalize.py` | Converts each ATS's raw JSON into the common columns. |
@@ -174,8 +176,9 @@ keeps a copy of every page and data file it loads, and serves that copy when off
 | `tests/test_rules.py` | The title rule. |
 | `tests/test_build.py` | first_seen, last_seen, removed, reopened, failed-source days, first_run, sorting, reproducible build. |
 | `tests/test_status_issue.py` | status.json counts and the issue body. |
+| `tests/test_run.py` | A run survives failing sources and keeps Workday within its time budget. |
 | `.github/workflows/daily.yml` | Runs the pipeline daily and commits the data. |
-| `.github/workflows/tests.yml` | Runs pytest on every push. |
+| `.github/workflows/tests.yml` | Runs pytest on every push and after every daily run. |
 | `.github/workflows/pages.yml` | Publishes the site and data files to GitHub Pages. |
 | `site/index.html` | Today page. |
 | `site/browse.html` | Browse page. |
@@ -190,6 +193,7 @@ keeps a copy of every page and data file it loads, and serves that copy when off
 | `data/history.csv` | One row per posting ever seen. |
 | `data/status.json` | Summary of the latest run. |
 | `pyproject.toml`, `uv.lock`, `.python-version` | Python project (standard library only; pytest for tests). |
+| `.gitignore` | Files git ignores. |
 | `.gitattributes` | Forces LF line endings so the history file is identical on every OS. |
 
 ## Run it locally

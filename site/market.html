@@ -164,9 +164,13 @@
     {
       const top = [...countBy(open.filter(r => r.location), r => r.location)].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 15);
       const blank = open.filter(r => !r.location).length;
-      const heading = top.length ? `${esc(top[0][0])} is the top location, with ${fmt(top[0][1])} open postings` : `No locations to report`;
+      // Some boards give a count ("2 Locations") instead of a place; the heading names the top actual place.
+      const isCount = loc => /^\d+ locations?$/i.test(loc);
+      const place = top.find(([loc]) => !isCount(loc)) || top[0];
+      const several = open.filter(r => isCount(r.location)).length;
+      const heading = top.length ? `${esc(place[0])} is the top named location, with ${fmt(place[1])} open postings` : `No locations to report`;
       const para = `The fifteen most common locations among the ${fmt(open.length)} open postings, using the location text each employer's board gives. Together they account for ${fmt(top.reduce((s, x) => s + x[1], 0))} postings` +
-        (blank ? `; ${fmt(blank)} postings list no location.` : ".") + ` Workday boards show “2 Locations” for jobs posted in several places.`;
+        (blank ? `; ${fmt(blank)} postings list no location.` : ".") + ` ${fmt(several)} open postings are for jobs in several places, which Workday boards list only as a count such as “2 Locations”; the chart keeps them as listed, and the heading names the top actual place.`;
       const el = section(6, heading, para, `<div class="chart" id="c6"></div>` + JW.tableView(top, ["Location", "Open postings"]));
       JW.barChart(el.querySelector("#c6"), top.map(([label, value]) => ({ label, value })), { valueLabel: "Top locations among open postings" });
     }

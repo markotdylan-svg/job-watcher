@@ -3,6 +3,9 @@ name: Tests
 on:
   push:
   pull_request:
+  workflow_run:          # pushes made by the daily run do not trigger "push"
+    workflows: ["Daily run"]
+    types: [completed]
   workflow_dispatch:
 
 jobs:
@@ -10,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.ref }}
       - uses: astral-sh/setup-uv@v6
       - run: uv sync
       - run: uv run pytest -v
