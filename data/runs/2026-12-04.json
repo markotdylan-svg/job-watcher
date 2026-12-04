@@ -1,0 +1,240 @@
+{
+  "run_time": "2026-12-04T21:29:44Z",
+  "run_date": "2026-12-04",
+  "sources": [
+    {
+      "ok": true,
+      "count": 226,
+      "error": "",
+      "name": "affirm",
+      "employer": "Affirm",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 180,
+      "error": "",
+      "name": "block",
+      "employer": "Block",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 262,
+      "error": "",
+      "name": "brex",
+      "employer": "Brex",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 77,
+      "error": "",
+      "name": "chime",
+      "employer": "Chime",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 261,
+      "error": "",
+      "name": "coinbase",
+      "employer": "Coinbase",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 31,
+      "error": "",
+      "name": "enova",
+      "employer": "Enova",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 29,
+      "error": "",
+      "name": "figure",
+      "employer": "Figure",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 67,
+      "error": "",
+      "name": "mercury",
+      "employer": "Mercury",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 35,
+      "error": "",
+      "name": "oportun",
+      "employer": "Oportun",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 180,
+      "error": "",
+      "name": "robinhood",
+      "employer": "Robinhood",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 202,
+      "error": "",
+      "name": "sezzle",
+      "employer": "Sezzle",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 58,
+      "error": "",
+      "name": "sofi",
+      "employer": "SoFi",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 750,
+      "error": "",
+      "name": "stripe",
+      "employer": "Stripe",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 74,
+      "error": "",
+      "name": "upstart",
+      "employer": "Upstart",
+      "ats": "greenhouse",
+      "seconds": 0.0
+    },
+    {
+      "ok": true,
+      "count": 178,
+      "error": "",
+      "name": "ramp",
+      "employer": "Ramp",
+      "ats": "ashby",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 140,
+      "error": "",
+      "name": "plaid",
+      "employer": "Plaid",
+      "ats": "ashby",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 17,
+      "error": "",
+      "name": "wealthfront",
+      "employer": "Wealthfront",
+      "ats": "lever",
+      "seconds": 0.7
+    },
+    {
+      "ok": true,
+      "count": 418,
+      "error": "",
+      "name": "experian",
+      "employer": "Experian",
+      "ats": "smartrecruiters",
+      "seconds": 2.3
+    },
+    {
+      "ok": true,
+      "count": 2041,
+      "error": "",
+      "name": "capitalone",
+      "employer": "Capital One",
+      "ats": "workday",
+      "seconds": 222.1
+    },
+    {
+      "ok": true,
+      "count": 589,
+      "error": "",
+      "name": "keybank",
+      "employer": "KeyBank",
+      "ats": "workday",
+      "seconds": 64.1
+    },
+    {
+      "ok": true,
+      "count": 735,
+      "error": "",
+      "name": "mtb",
+      "employer": "M&T Bank",
+      "ats": "workday",
+      "seconds": 72.6
+    },
+    {
+      "ok": true,
+      "count": 1684,
+      "error": "",
+      "name": "pnc",
+      "employer": "PNC",
+      "ats": "workday",
+      "seconds": 193.8
+    },
+    {
+      "ok": true,
+      "count": 336,
+      "error": "",
+      "name": "spglobal",
+      "employer": "S&P Global",
+      "ats": "workday",
+      "seconds": 28.1
+    },
+    {
+      "ok": true,
+      "count": 24,
+      "error": "",
+      "name": "synchrony",
+      "employer": "Synchrony",
+      "ats": "workday",
+      "seconds": 2.6
+    },
+    {
+      "ok": true,
+      "count": 1211,
+      "error": "",
+      "name": "truist",
+      "employer": "Truist",
+      "ats": "workday",
+      "seconds": 113.2
+    },
+    {
+      "ok": true,
+      "count": 1476,
+      "error": "",
+      "name": "wellsfargo",
+      "employer": "Wells Fargo",
+      "ats": "workday",
+      "seconds": 143.9
+    }
+  ]
+}
