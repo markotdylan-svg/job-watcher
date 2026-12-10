@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-09T00:07:12Z",
-  "run_date": "2026-12-09",
+  "run_time": "2026-12-10T04:11:07Z",
+  "run_date": "2026-12-10",
   "first_run_date": "2026-11-25",
-  "days_with_success": 13,
-  "open": 11527,
-  "new_today": 538,
-  "removed_today": 429,
+  "days_with_success": 14,
+  "open": 11595,
+  "new_today": 511,
+  "removed_today": 524,
   "sources": [
     {
       "name": "affirm",
@@ -20,7 +20,7 @@
       "employer": "Block",
       "ats": "greenhouse",
       "ok": true,
-      "count": 180,
+      "count": 182,
       "error": ""
     },
     {
@@ -28,7 +28,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 264,
+      "count": 271,
       "error": ""
     },
     {
@@ -36,7 +36,7 @@
       "employer": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "count": 78,
+      "count": 75,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 255,
+      "count": 254,
       "error": ""
     },
     {
@@ -52,7 +52,7 @@
       "employer": "Enova",
       "ats": "greenhouse",
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": ""
     },
     {
@@ -60,7 +60,7 @@
       "employer": "Figure",
       "ats": "greenhouse",
       "ok": true,
-      "count": 28,
+      "count": 27,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 179,
+      "count": 184,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
       "employer": "Sezzle",
       "ats": "greenhouse",
       "ok": true,
-      "count": 177,
+      "count": 165,
       "error": ""
     },
     {
@@ -108,7 +108,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 738,
+      "count": 737,
       "error": ""
     },
     {
@@ -124,7 +124,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 187,
+      "count": 188,
       "error": ""
     },
     {
@@ -132,7 +132,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 141,
+      "count": 138,
       "error": ""
     },
     {
@@ -140,7 +140,7 @@
       "employer": "Wealthfront",
       "ats": "lever",
       "ok": true,
-      "count": 17,
+      "count": 16,
       "error": ""
     },
     {
@@ -148,7 +148,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 420,
+      "count": 413,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2055,
+      "count": 2082,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 586,
+      "count": 589,
       "error": ""
     },
     {
@@ -172,7 +172,7 @@
       "employer": "M&T Bank",
       "ats": "workday",
       "ok": true,
-      "count": 722,
+      "count": 714,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
       "employer": "S&P Global",
       "ats": "workday",
       "ok": true,
-      "count": 350,
+      "count": 352,
       "error": ""
     },
     {
@@ -196,7 +196,7 @@
       "employer": "Synchrony",
       "ats": "workday",
       "ok": true,
-      "count": 22,
+      "count": 25,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1211,
+      "count": 1182,
       "error": ""
     },
     {
@@ -212,7 +212,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1425,
+      "count": 1508,
       "error": ""
     }
   ]
