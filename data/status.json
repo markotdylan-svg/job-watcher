@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-12T06:34:52Z",
-  "run_date": "2026-12-12",
+  "run_time": "2026-12-13T05:14:40Z",
+  "run_date": "2026-12-13",
   "first_run_date": "2026-11-25",
-  "days_with_success": 16,
-  "open": 11527,
-  "new_today": 374,
-  "removed_today": 378,
+  "days_with_success": 17,
+  "open": 11468,
+  "new_today": 13,
+  "removed_today": 77,
   "sources": [
     {
       "name": "affirm",
@@ -44,7 +44,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 243,
+      "count": 245,
       "error": ""
     },
     {
@@ -108,7 +108,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 734,
+      "count": 732,
       "error": ""
     },
     {
@@ -148,7 +148,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 419,
+      "count": 418,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2080,
+      "count": 2077,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 582,
+      "count": 586,
       "error": ""
     },
     {
@@ -203,16 +203,16 @@
       "name": "truist",
       "employer": "Truist",
       "ats": "workday",
-      "ok": true,
-      "count": 1165,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "wellsfargo",
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1464,
+      "count": 1405,
       "error": ""
     }
   ]
