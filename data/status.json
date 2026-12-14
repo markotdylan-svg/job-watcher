@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-13T05:14:40Z",
-  "run_date": "2026-12-13",
+  "run_time": "2026-12-14T04:25:32Z",
+  "run_date": "2026-12-14",
   "first_run_date": "2026-11-25",
-  "days_with_success": 17,
-  "open": 11468,
-  "new_today": 13,
-  "removed_today": 77,
+  "days_with_success": 18,
+  "open": 11421,
+  "new_today": 24,
+  "removed_today": 76,
   "sources": [
     {
       "name": "affirm",
@@ -20,7 +20,7 @@
       "employer": "Block",
       "ats": "greenhouse",
       "ok": true,
-      "count": 187,
+      "count": 186,
       "error": ""
     },
     {
@@ -28,7 +28,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 285,
+      "count": 288,
       "error": ""
     },
     {
@@ -36,7 +36,7 @@
       "employer": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "count": 74,
+      "count": 75,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 188,
+      "count": 181,
       "error": ""
     },
     {
@@ -108,7 +108,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 732,
+      "count": 730,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2077,
+      "count": 2074,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 586,
+      "count": 588,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
       "employer": "S&P Global",
       "ats": "workday",
       "ok": true,
-      "count": 361,
+      "count": 363,
       "error": ""
     },
     {
@@ -203,16 +203,16 @@
       "name": "truist",
       "employer": "Truist",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1166,
+      "error": ""
     },
     {
       "name": "wellsfargo",
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1405,
+      "count": 1362,
       "error": ""
     }
   ]
