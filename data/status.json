@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-16T21:46:22Z",
-  "run_date": "2026-12-16",
+  "run_time": "2026-12-17T18:27:23Z",
+  "run_date": "2026-12-17",
   "first_run_date": "2026-11-25",
-  "days_with_success": 20,
-  "open": 11412,
-  "new_today": 231,
-  "removed_today": 266,
+  "days_with_success": 21,
+  "open": 11475,
+  "new_today": 910,
+  "removed_today": 1002,
   "sources": [
     {
       "name": "affirm",
@@ -28,7 +28,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 272,
+      "count": 274,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 223,
+      "count": 225,
       "error": ""
     },
     {
@@ -52,7 +52,7 @@
       "employer": "Enova",
       "ats": "greenhouse",
       "ok": true,
-      "count": 32,
+      "count": 33,
       "error": ""
     },
     {
@@ -60,7 +60,7 @@
       "employer": "Figure",
       "ats": "greenhouse",
       "ok": true,
-      "count": 28,
+      "count": 27,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 208,
+      "count": 213,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
       "employer": "Sezzle",
       "ats": "greenhouse",
       "ok": true,
-      "count": 162,
+      "count": 155,
       "error": ""
     },
     {
@@ -100,7 +100,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 62,
+      "count": 65,
       "error": ""
     },
     {
@@ -108,7 +108,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 736,
+      "count": 742,
       "error": ""
     },
     {
@@ -116,7 +116,7 @@
       "employer": "Upstart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 66,
+      "count": 63,
       "error": ""
     },
     {
@@ -124,7 +124,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 184,
+      "count": 183,
       "error": ""
     },
     {
@@ -148,7 +148,7 @@
       "employer": "Experian",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 413,
+      "count": 411,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2081,
+      "count": 2071,
       "error": ""
     },
     {
@@ -171,24 +171,24 @@
       "name": "mtb",
       "employer": "M&T Bank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 693,
+      "error": ""
     },
     {
       "name": "pnc",
       "employer": "PNC",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 2000,
+      "error": ""
     },
     {
       "name": "spglobal",
       "employer": "S&P Global",
       "ats": "workday",
       "ok": true,
-      "count": 371,
+      "count": 360,
       "error": ""
     },
     {
@@ -196,24 +196,24 @@
       "employer": "Synchrony",
       "ats": "workday",
       "ok": true,
-      "count": 19,
+      "count": 18,
       "error": ""
     },
     {
       "name": "truist",
       "employer": "Truist",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "TimeoutError: Workday board not finished after 570s (offset 1040 of 1133)"
+      "ok": true,
+      "count": 1138,
+      "error": ""
     },
     {
       "name": "wellsfargo",
       "employer": "Wells Fargo",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "skipped: Workday time budget used up"
+      "ok": true,
+      "count": 1490,
+      "error": ""
     }
   ]
 }
