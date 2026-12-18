@@ -1,0 +1,240 @@
+{
+  "run_time": "2026-12-18T18:08:46Z",
+  "run_date": "2026-12-18",
+  "sources": [
+    {
+      "ok": true,
+      "count": 216,
+      "error": "",
+      "name": "affirm",
+      "employer": "Affirm",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 171,
+      "error": "",
+      "name": "block",
+      "employer": "Block",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 274,
+      "error": "",
+      "name": "brex",
+      "employer": "Brex",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 76,
+      "error": "",
+      "name": "chime",
+      "employer": "Chime",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 223,
+      "error": "",
+      "name": "coinbase",
+      "employer": "Coinbase",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 33,
+      "error": "",
+      "name": "enova",
+      "employer": "Enova",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 26,
+      "error": "",
+      "name": "figure",
+      "employer": "Figure",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 62,
+      "error": "",
+      "name": "mercury",
+      "employer": "Mercury",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 43,
+      "error": "",
+      "name": "oportun",
+      "employer": "Oportun",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 216,
+      "error": "",
+      "name": "robinhood",
+      "employer": "Robinhood",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 147,
+      "error": "",
+      "name": "sezzle",
+      "employer": "Sezzle",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 67,
+      "error": "",
+      "name": "sofi",
+      "employer": "SoFi",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 743,
+      "error": "",
+      "name": "stripe",
+      "employer": "Stripe",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 60,
+      "error": "",
+      "name": "upstart",
+      "employer": "Upstart",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 183,
+      "error": "",
+      "name": "ramp",
+      "employer": "Ramp",
+      "ats": "ashby",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 131,
+      "error": "",
+      "name": "plaid",
+      "employer": "Plaid",
+      "ats": "ashby",
+      "seconds": 0.0
+    },
+    {
+      "ok": true,
+      "count": 13,
+      "error": "",
+      "name": "wealthfront",
+      "employer": "Wealthfront",
+      "ats": "lever",
+      "seconds": 1.8
+    },
+    {
+      "ok": true,
+      "count": 399,
+      "error": "",
+      "name": "experian",
+      "employer": "Experian",
+      "ats": "smartrecruiters",
+      "seconds": 2.3
+    },
+    {
+      "ok": true,
+      "count": 2051,
+      "error": "",
+      "name": "capitalone",
+      "employer": "Capital One",
+      "ats": "workday",
+      "seconds": 131.5
+    },
+    {
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests",
+      "name": "keybank",
+      "employer": "KeyBank",
+      "ats": "workday",
+      "seconds": 770.3
+    },
+    {
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests",
+      "name": "mtb",
+      "employer": "M&T Bank",
+      "ats": "workday",
+      "seconds": 242.4
+    },
+    {
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests",
+      "name": "pnc",
+      "employer": "PNC",
+      "ats": "workday",
+      "seconds": 427.3
+    },
+    {
+      "ok": false,
+      "count": 0,
+      "error": "TimeoutError: Workday board not finished after 600s (offset 220 of 363)",
+      "name": "spglobal",
+      "employer": "S&P Global",
+      "ats": "workday",
+      "seconds": 742.2
+    },
+    {
+      "ok": true,
+      "count": 19,
+      "error": "",
+      "name": "synchrony",
+      "employer": "Synchrony",
+      "ats": "workday",
+      "seconds": 0.7
+    },
+    {
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests",
+      "name": "truist",
+      "employer": "Truist",
+      "ats": "workday",
+      "seconds": 246.5
+    },
+    {
+      "ok": false,
+      "count": 0,
+      "error": "skipped: Workday time budget used up",
+      "name": "wellsfargo",
+      "employer": "Wells Fargo",
+      "ats": "workday",
+      "seconds": 0.0
+    }
+  ]
+}
