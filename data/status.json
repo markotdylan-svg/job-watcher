@@ -1,18 +1,18 @@
 {
-  "run_time": "2026-12-19T17:39:04Z",
-  "run_date": "2026-12-19",
+  "run_time": "2026-12-20T17:47:55Z",
+  "run_date": "2026-12-20",
   "first_run_date": "2026-11-25",
-  "days_with_success": 23,
-  "open": 11393,
-  "new_today": 485,
-  "removed_today": 634,
+  "days_with_success": 24,
+  "open": 11390,
+  "new_today": 8,
+  "removed_today": 12,
   "sources": [
     {
       "name": "affirm",
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 219,
+      "count": 218,
       "error": ""
     },
     {
@@ -28,7 +28,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 283,
+      "count": 278,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 214,
+      "count": 215,
       "error": ""
     },
     {
@@ -108,7 +108,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 741,
+      "count": 740,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2033,
+      "count": 2032,
       "error": ""
     },
     {
@@ -164,31 +164,31 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 592,
+      "count": 590,
       "error": ""
     },
     {
       "name": "mtb",
       "employer": "M&T Bank",
       "ats": "workday",
-      "ok": true,
-      "count": 685,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "pnc",
       "employer": "PNC",
       "ats": "workday",
-      "ok": true,
-      "count": 2000,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "TimeoutError: Workday board not finished after 600s (offset 480 of 2000)"
     },
     {
       "name": "spglobal",
       "employer": "S&P Global",
       "ats": "workday",
       "ok": true,
-      "count": 365,
+      "count": 372,
       "error": ""
     },
     {
@@ -204,16 +204,16 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1115,
+      "count": 1114,
       "error": ""
     },
     {
       "name": "wellsfargo",
       "employer": "Wells Fargo",
       "ats": "workday",
-      "ok": true,
-      "count": 1511,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "TimeoutError: Workday board not finished after 421s (offset 1200 of 1460)"
     }
   ]
 }
