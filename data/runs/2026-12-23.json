@@ -1,0 +1,240 @@
+{
+  "run_time": "2026-12-23T19:36:59Z",
+  "run_date": "2026-12-23",
+  "sources": [
+    {
+      "ok": true,
+      "count": 203,
+      "error": "",
+      "name": "affirm",
+      "employer": "Affirm",
+      "ats": "greenhouse",
+      "seconds": 0.2
+    },
+    {
+      "ok": true,
+      "count": 176,
+      "error": "",
+      "name": "block",
+      "employer": "Block",
+      "ats": "greenhouse",
+      "seconds": 0.2
+    },
+    {
+      "ok": true,
+      "count": 283,
+      "error": "",
+      "name": "brex",
+      "employer": "Brex",
+      "ats": "greenhouse",
+      "seconds": 0.2
+    },
+    {
+      "ok": true,
+      "count": 74,
+      "error": "",
+      "name": "chime",
+      "employer": "Chime",
+      "ats": "greenhouse",
+      "seconds": 0.2
+    },
+    {
+      "ok": true,
+      "count": 218,
+      "error": "",
+      "name": "coinbase",
+      "employer": "Coinbase",
+      "ats": "greenhouse",
+      "seconds": 0.2
+    },
+    {
+      "ok": true,
+      "count": 31,
+      "error": "",
+      "name": "enova",
+      "employer": "Enova",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 25,
+      "error": "",
+      "name": "figure",
+      "employer": "Figure",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 55,
+      "error": "",
+      "name": "mercury",
+      "employer": "Mercury",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 49,
+      "error": "",
+      "name": "oportun",
+      "employer": "Oportun",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 216,
+      "error": "",
+      "name": "robinhood",
+      "employer": "Robinhood",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 128,
+      "error": "",
+      "name": "sezzle",
+      "employer": "Sezzle",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 72,
+      "error": "",
+      "name": "sofi",
+      "employer": "SoFi",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 726,
+      "error": "",
+      "name": "stripe",
+      "employer": "Stripe",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 55,
+      "error": "",
+      "name": "upstart",
+      "employer": "Upstart",
+      "ats": "greenhouse",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 178,
+      "error": "",
+      "name": "ramp",
+      "employer": "Ramp",
+      "ats": "ashby",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 126,
+      "error": "",
+      "name": "plaid",
+      "employer": "Plaid",
+      "ats": "ashby",
+      "seconds": 0.1
+    },
+    {
+      "ok": true,
+      "count": 12,
+      "error": "",
+      "name": "wealthfront",
+      "employer": "Wealthfront",
+      "ats": "lever",
+      "seconds": 0.6
+    },
+    {
+      "ok": true,
+      "count": 381,
+      "error": "",
+      "name": "experian",
+      "employer": "Experian",
+      "ats": "smartrecruiters",
+      "seconds": 1.8
+    },
+    {
+      "ok": true,
+      "count": 1986,
+      "error": "",
+      "name": "capitalone",
+      "employer": "Capital One",
+      "ats": "workday",
+      "seconds": 138.0
+    },
+    {
+      "ok": true,
+      "count": 583,
+      "error": "",
+      "name": "keybank",
+      "employer": "KeyBank",
+      "ats": "workday",
+      "seconds": 372.6
+    },
+    {
+      "ok": true,
+      "count": 687,
+      "error": "",
+      "name": "mtb",
+      "employer": "M&T Bank",
+      "ats": "workday",
+      "seconds": 135.3
+    },
+    {
+      "ok": true,
+      "count": 1996,
+      "error": "",
+      "name": "pnc",
+      "employer": "PNC",
+      "ats": "workday",
+      "seconds": 469.5
+    },
+    {
+      "ok": true,
+      "count": 371,
+      "error": "",
+      "name": "spglobal",
+      "employer": "S&P Global",
+      "ats": "workday",
+      "seconds": 46.5
+    },
+    {
+      "ok": true,
+      "count": 13,
+      "error": "",
+      "name": "synchrony",
+      "employer": "Synchrony",
+      "ats": "workday",
+      "seconds": 0.8
+    },
+    {
+      "ok": false,
+      "count": 0,
+      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests",
+      "name": "truist",
+      "employer": "Truist",
+      "ats": "workday",
+      "seconds": 266.7
+    },
+    {
+      "ok": true,
+      "count": 1497,
+      "error": "",
+      "name": "wellsfargo",
+      "employer": "Wells Fargo",
+      "ats": "workday",
+      "seconds": 534.1
+    }
+  ]
+}
