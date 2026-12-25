@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-24T19:32:20Z",
-  "run_date": "2026-12-24",
+  "run_time": "2026-12-25T19:20:27Z",
+  "run_date": "2026-12-25",
   "first_run_date": "2026-11-25",
-  "days_with_success": 28,
-  "open": 11218,
-  "new_today": 81,
-  "removed_today": 109,
+  "days_with_success": 29,
+  "open": 11091,
+  "new_today": 156,
+  "removed_today": 325,
   "sources": [
     {
       "name": "affirm",
@@ -28,7 +28,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 282,
+      "count": 283,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
       "employer": "Sezzle",
       "ats": "greenhouse",
       "ok": true,
-      "count": 128,
+      "count": 126,
       "error": ""
     },
     {
@@ -108,7 +108,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 724,
+      "count": 721,
       "error": ""
     },
     {
@@ -156,23 +156,23 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 1980,
+      "count": 1975,
       "error": ""
     },
     {
       "name": "keybank",
       "employer": "KeyBank",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 575,
+      "error": ""
     },
     {
       "name": "mtb",
       "employer": "M&T Bank",
       "ats": "workday",
       "ok": true,
-      "count": 695,
+      "count": 692,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "employer": "PNC",
       "ats": "workday",
       "ok": true,
-      "count": 1999,
+      "count": 2000,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
       "employer": "S&P Global",
       "ats": "workday",
       "ok": true,
-      "count": 373,
+      "count": 372,
       "error": ""
     },
     {
@@ -196,24 +196,24 @@
       "employer": "Synchrony",
       "ats": "workday",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "error": ""
     },
     {
       "name": "truist",
       "employer": "Truist",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "RuntimeError: gave up after 8 attempts: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1071,
+      "error": ""
     },
     {
       "name": "wellsfargo",
       "employer": "Wells Fargo",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "skipped: Workday time budget used up"
+      "ok": true,
+      "count": 1413,
+      "error": ""
     }
   ]
 }
