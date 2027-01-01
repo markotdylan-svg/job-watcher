@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-31T20:33:27Z",
-  "run_date": "2026-12-31",
+  "run_time": "2027-01-01T20:52:47Z",
+  "run_date": "2027-01-01",
   "first_run_date": "2026-11-25",
-  "days_with_success": 35,
-  "open": 10662,
-  "new_today": 90,
-  "removed_today": 266,
+  "days_with_success": 36,
+  "open": 10574,
+  "new_today": 46,
+  "removed_today": 150,
   "sources": [
     {
       "name": "affirm",
@@ -20,7 +20,7 @@
       "employer": "Block",
       "ats": "greenhouse",
       "ok": true,
-      "count": 173,
+      "count": 172,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 214,
+      "count": 201,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 1931,
+      "count": 1933,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "KeyBank",
       "ats": "workday",
       "ok": true,
-      "count": 543,
+      "count": 533,
       "error": ""
     },
     {
@@ -172,7 +172,7 @@
       "employer": "M&T Bank",
       "ats": "workday",
       "ok": true,
-      "count": 672,
+      "count": 669,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
       "employer": "S&P Global",
       "ats": "workday",
       "ok": true,
-      "count": 367,
+      "count": 371,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
       "employer": "Truist",
       "ats": "workday",
       "ok": true,
-      "count": 1021,
+      "count": 1038,
       "error": ""
     },
     {
@@ -212,7 +212,7 @@
       "employer": "Wells Fargo",
       "ats": "workday",
       "ok": true,
-      "count": 1142,
+      "count": 1058,
       "error": ""
     }
   ]
